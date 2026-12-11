@@ -30,10 +30,10 @@ executable = "BD699FAA-A17A-48DF-9DAE-DB410A1C6216"
 html = "C4C096F2-61C3-47B9-8DB6-AC698F2C42EE"
 
 [dependencies]
-game-toolkit = "0.11.1"
+game-toolkit = "0.13.0"
 ifiction = { version = "0.2", default-features = false }
-loremaster-runtime = "0.2"
-loremaster-model = "0.2"
+loremaster-runtime = "0.4"
+loremaster-model = "0.4"
 serde_json = "1"
 bytemuck = { version = "1", features = ["derive"] }
 
@@ -43,7 +43,7 @@ env_logger = "0.11"
 
 [build-dependencies]
 ifiction-build = "0.2"
-loremaster-project = "0.2"
+loremaster-project = "0.4"
 serde_json = "1"
 
 [profile.dev.package."*"]
